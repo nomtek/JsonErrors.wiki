@@ -27,7 +27,7 @@ Codes are customizable. They can be either numeric or string.
 The `error_dictionary` hash defines what error classes are connected to which error codes.
 
 You can create different custom codes and connect them to your error classes. 
-Lets say you have authentication and you want to respond with HTTP `403 Forbidden` whenever someone is unauthenticated. You can do it 2 ways:
+Let's say you have authentication and you want to respond with HTTP `403 Forbidden` whenever someone is unauthenticated. You can do it 2 ways:
 
 ### **1. By handling custom error class**
 
@@ -60,7 +60,7 @@ Then just raise the error while checking the authentication.
 raise JsonErrors::Error.unauthenticated('Authentication needed') 
 ```
 
-Both cases you will get the HTTP `403 Forbidden` response with JSON formatted body:
+In both cases you will get the HTTP `403 Forbidden` response with JSON formatted body:
 
 ```json
 {
