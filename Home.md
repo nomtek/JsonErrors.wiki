@@ -1,1 +1,5 @@
-Welcome to the JsonErrors wiki!
+# Usage
+## Basic usage
+## Custom codes
+## ActiveRecord validation errors
+## Custom payload
