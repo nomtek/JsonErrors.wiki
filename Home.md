@@ -1,5 +1,5 @@
 ## Usage
 * [Basic usage](https://github.com/nomtek/JsonErrors/wiki/Basic-usage)
-* Custom codes
+* [Custom codes](https://github.com/nomtek/JsonErrors/wiki/Custom-codes)
 * ActiveRecord validation errors
 * Custom payload
