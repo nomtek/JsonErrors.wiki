@@ -6,7 +6,7 @@ For example, the client application needs few more things:
   next_try_at: '2021-08-03 13:45:00'
 }
 ```
-Any additional data you can send with every error registered in `custom_codes` except the code that is marked as `validation_errors`.
+Any additional data you can send with every error registered in `custom_codes` except the code that is marked `validation_errors`.
 
 Use `JsonErrors::Error` facade and add payload as a parameter:
 ```ruby
