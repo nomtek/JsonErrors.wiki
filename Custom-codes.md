@@ -11,17 +11,17 @@ JsonErrors.configure do |config|
   }
 
   config.error_dictionary = {
-    ActiveRecord::RecordInvalid => :validation_failed,
-    ActionController::ParameterMissing => :parameter_missing,
-    ActiveRecord::RecordNotFound => :not_found,
-    ActiveRecord::ActiveRecordError => :database_error,
-    StandardError => :internal_server_error
+    "ActiveRecord::RecordInvalid" => :validation_failed,
+    "ActionController::ParameterMissing" => :parameter_missing,
+    "ActiveRecord::RecordNotFound" => :not_found,
+    "ActiveRecord::ActiveRecordError" => :database_error,
+    "StandardError" => :internal_server_error
   }
 end
 ```
 
 The `custom_codes` hash assigns the error label to the error code and HTTP status code of the response.
-So, the error labelled with `:general_error` will be considered as `1001` code under the HTTP `500 Internal Server Error` response.
+So, the error labelled with `:general_error` will be considered `1001` code under the HTTP `500 Internal Server Error` response.
 Codes are customizable. They can be either numeric or string. 
 
 The `error_dictionary` hash defines what error classes are connected to which error codes.
@@ -60,7 +60,7 @@ Then just raise the error while checking the authentication.
 raise JsonErrors::Error.unauthenticated('Authentication needed') 
 ```
 
-In both cases you will get the HTTP `403 Forbidden` response with JSON formatted body:
+In both cases, you will get the HTTP `403 Forbidden` response with JSON JSON-formatted body:
 
 ```json
 {
